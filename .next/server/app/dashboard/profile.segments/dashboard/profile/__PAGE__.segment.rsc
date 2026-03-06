@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[35383,["/_next/static/chunks/a88c2e7bdaf5def2.js","/_next/static/chunks/592ad2731c419cea.js","/_next/static/chunks/8d9ce281e2699520.js","/_next/static/chunks/8732efa488cdaf1b.js","/_next/static/chunks/f39f2a82407fb7aa.js"],"default"]
+3:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"JivCUa8cpju5HsFs1KqiD","rsc":["$","$1","c",{"children":[["$","div",null,{"className":"max-w-4xl mx-auto","children":[["$","div",null,{"className":"mb-6","children":[["$","h1",null,{"className":"text-2xl font-bold text-slate-900 dark:text-white","children":"My Profile"}],["$","p",null,{"className":"text-slate-500 dark:text-slate-400","children":"Manage your personal information, experience, and skills."}]]}],["$","div",null,{"className":"bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm","children":["$","$L2",null,{}]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/f39f2a82407fb7aa.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Resume%20Screener/resume-screener/frontend/src/app/signup/template.tsx"],"sourcesContent":["\"use client\";\r\nimport { motion } from \"framer-motion\";\r\n\r\nexport default function Template({ children }: { children: React.ReactNode }) {\r\n    return (\r\n        <motion.div\r\n            initial={{ x: 20, opacity: 0 }}\r\n            animate={{ x: 0, opacity: 1 }}\r\n            transition={{ ease: \"easeInOut\", duration: 0.4 }}\r\n            className=\"w-full min-h-screen\"\r\n        >\r\n            {children}\r\n        </motion.div>\r\n    );\r\n}\r\n"],"names":[],"mappings":";;;;;AACA;AADA;;;AAGe,SAAS,SAAS,EAAE,QAAQ,EAAiC;IACxE,qBACI,8OAAC,oMAAM,CAAC,GAAG;QACP,SAAS;YAAE,GAAG;YAAI,SAAS;QAAE;QAC7B,SAAS;YAAE,GAAG;YAAG,SAAS;QAAE;QAC5B,YAAY;YAAE,MAAM;YAAa,UAAU;QAAI;QAC/C,WAAU;kBAET;;;;;;AAGb"}}]
+}

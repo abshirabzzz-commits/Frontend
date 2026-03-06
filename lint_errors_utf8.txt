@@ -1,0 +1,98 @@
+﻿
+> resume-screener@0.1.0 lint
+> eslint
+
+
+D:\Resume Screener\resume-screener\src\app\dashboard\page.tsx
+   17:9   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Resume Screener\resume-screener\src\app\dashboard\page.tsx:17:9
+  15 |
+  16 |     useEffect(() => {
+> 17 |         setProfile(storage.getItem<Profile>('rs_profile'));
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  18 |         setSkills(storage.getItem<string[]>('rs_skills') || []);
+  19 |         setResume(storage.getItem<Resume>('rs_resume'));
+  20 |     }, []);  react-hooks/set-state-in-effect
+   57:29  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react/no-unescaped-entities
+   57:36  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react/no-unescaped-entities
+  156:89  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react/no-unescaped-entities
+
+D:\Resume Screener\resume-screener\src\app\login\page.tsx
+  21:18  warning  'err' is defined but never used                                  @typescript-eslint/no-unused-vars
+  85:24  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+D:\Resume Screener\resume-screener\src\app\signup\page.tsx
+  22:18  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Resume Screener\resume-screener\src\components\Navbar.tsx
+  3:10  warning  'motion' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Resume Screener\resume-screener\src\components\ProfileForm.tsx
+  27:27  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Resume Screener\resume-screener\src\components\ProfileForm.tsx:27:27
+  25 |         const savedSkills = storage.getItem<string[]>('rs_skills');
+  26 |
+> 27 |         if (savedProfile) setFormData(savedProfile);
+     |                           ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  28 |         if (savedSkills) setSkills(savedSkills);
+  29 |
+  30 |         if (user && !savedProfile) {  react-hooks/set-state-in-effect
+
+D:\Resume Screener\resume-screener\src\components\ResumeUploadCard.tsx
+   4:33  warning  'FiCheck' is defined but never used             @typescript-eslint/no-unused-vars
+   4:47  warning  'FiLoader' is defined but never used            @typescript-eslint/no-unused-vars
+  10:12  warning  'uploading' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+D:\Resume Screener\resume-screener\src\components\Sidebar.tsx
+   6:46  warning  'FiMenu' is defined but never used                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  20:11  warning  'sidebarVariants' is assigned a value but never used                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  49:33  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+D:\Resume Screener\resume-screener\src\components\StrengthMeter.tsx
+  10:9  error  Error: Cannot access variable before it is declared
+
+`calculateStrength` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+D:\Resume Screener\resume-screener\src\components\StrengthMeter.tsx:10:9
+   8 |
+   9 |     useEffect(() => {
+> 10 |         calculateStrength();
+     |         ^^^^^^^^^^^^^^^^^ `calculateStrength` accessed before it is declared
+  11 |     }, []);
+  12 |
+  13 |     const calculateStrength = () => {
+
+D:\Resume Screener\resume-screener\src\components\StrengthMeter.tsx:13:5
+  11 |     }, []);
+  12 |
+> 13 |     const calculateStrength = () => {
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 14 |         let score = 0;
+     | ^^^^^^^^^^^^^^^^^^^^^^
+> 15 |         const profile = storage.getItem<Profile>('rs_profile');
+     ΓÇª
+     | ^^^^^^^^^^^^^^^^^^^^^^
+> 36 |         setStrength(score);
+     | ^^^^^^^^^^^^^^^^^^^^^^
+> 37 |     };
+     | ^^^^^^^ `calculateStrength` is declared here
+  38 |
+  39 |     const getColor = (s: number) => {
+  40 |         if (s < 40) return 'bg-red-500';  react-hooks/immutability
+
+Γ£û 16 problems (7 errors, 9 warnings)
+

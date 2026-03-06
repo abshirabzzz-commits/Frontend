@@ -1,0 +1,48 @@
+﻿
+> resume-screener@0.1.0 lint
+> eslint
+
+
+D:\Resume Screener\resume-screener\src\app\dashboard\page.tsx
+   20:9   warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')
+  157:89  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                 react/no-unescaped-entities
+
+D:\Resume Screener\resume-screener\src\app\signup\page.tsx
+  22:18  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Resume Screener\resume-screener\src\components\Navbar.tsx
+  3:10  warning  'motion' is defined but never used  @typescript-eslint/no-unused-vars
+
+D:\Resume Screener\resume-screener\src\components\ProfileForm.tsx
+  33:9  warning  Unused eslint-disable directive (no problems were reported from 'react-hooks/exhaustive-deps')
+
+D:\Resume Screener\resume-screener\src\components\ResumeUploadCard.tsx
+  10:12  warning  'uploading' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+D:\Resume Screener\resume-screener\src\components\Sidebar.tsx
+   6:46  warning  'FiMenu' is defined but never used                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  20:11  warning  'sidebarVariants' is assigned a value but never used                                                                                                                                                                                                                                     @typescript-eslint/no-unused-vars
+  49:33  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+D:\Resume Screener\resume-screener\src\components\StrengthMeter.tsx
+   4:28  warning  'Resume' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              @typescript-eslint/no-unused-vars
+  30:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\Resume Screener\resume-screener\src\components\StrengthMeter.tsx:30:9
+  28 |
+  29 |     useEffect(() => {
+> 30 |         calculateStrength();
+     |         ^^^^^^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  31 |     }, []);
+  32 |
+  33 |     const getColor = (s: number) => {  react-hooks/set-state-in-effect
+
+Γ£û 11 problems (2 errors, 9 warnings)
+  0 errors and 2 warnings potentially fixable with the `--fix` option.
+
